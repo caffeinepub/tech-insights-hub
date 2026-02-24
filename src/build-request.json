@@ -1,0 +1,64 @@
+{
+  "kind": "build_request",
+  "title": "Add 20 blog articles covering AI and cybersecurity topics",
+  "projectName": "Tech Insights Hub",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-14",
+      "text": "Generate 20 new blog articles, each containing exactly 250 words, covering diverse topics within AI (Artificial Intelligence) and cybersecurity domains",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-last"
+        ],
+        "quotes": [
+          "add 20 articles with the 250 words of each topic like ai cybersecurity"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Exactly 20 new blog posts are created",
+        "Each article contains exactly 250 words of content",
+        "Topics are distributed across AI and cybersecurity themes (e.g., machine learning, neural networks, data privacy, threat detection, encryption)",
+        "Each article has a unique, descriptive title",
+        "Each article includes an excerpt (first 100-150 characters)",
+        "Articles are assigned to appropriate categories (AI, Cybersecurity, or both)",
+        "Content is original, informative, and SEO-friendly",
+        "Each article includes author, publication date, and category metadata"
+      ]
+    },
+    {
+      "id": "REQ-15",
+      "text": "Ensure all 20 new articles are immediately available on the blog listing page, searchable via the search bar, and filterable by their assigned categories",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-last"
+        ]
+      },
+      "acceptanceCriteria": [
+        "New articles appear in the blog listing page without requiring manual refresh",
+        "Articles are searchable by title and content keywords",
+        "Category filters correctly include and display the new AI and cybersecurity articles",
+        "Articles appear in reverse chronological order (newest first)",
+        "Sitemap is updated to include all new article URLs"
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify existing blog post data or structure",
+    "Maintain the existing BlogPost type definition in backend/main.mo",
+    "Keep article word count at exactly 250 words per article",
+    "Use only AI and cybersecurity as primary topic domains"
+  ],
+  "nonGoals": [
+    "Adding new categories beyond what already exists (AI, Cybersecurity, Cloud Computing, etc.)",
+    "Modifying the blog post display layout or styling",
+    "Implementing new blog features or functionality",
+    "Adding images or multimedia content to articles"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}
